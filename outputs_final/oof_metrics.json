@@ -1,0 +1,36 @@
+{
+  "threshold_0.5": {
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 0.65,
+    "f1": 0.5652173913043478,
+    "confusion_matrix": [
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        13
+      ]
+    ]
+  },
+  "best_threshold": 0.4100000000000001,
+  "best_threshold_accuracy": 0.5,
+  "best_threshold_metrics": {
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "confusion_matrix": [
+      [
+        0,
+        20
+      ],
+      [
+        0,
+        20
+      ]
+    ]
+  }
+}
